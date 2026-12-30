@@ -1,0 +1,13 @@
+{
+  "name": "ban-tin-vi-mo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blog cá nhân chia sẻ nhận định kinh tế vĩ mô và phân tích cơ bản thị trường tài chính",
+  "scripts": {
+    "build": "node scripts/generate-manifest.mjs",
+    "sync:posts": "node scripts/generate-manifest.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Trading — Phân tích Kinh tế Vĩ mô & Thị trường Tài chính</title>
-  <meta name="description" content="Blog cá nhân Trading chuyên chia sẻ báo cáo vĩ mô hàng tuần, lịch kinh tế và phân tích cơ bản thị trường tài chính (Vĩ mô, USD, XAUUSD, VN-Index)." />
+  <meta name="description" content="Blog chia sẻ phân tích kinh tế vĩ mô, lịch kinh tế Mỹ – Việt Nam, xu hướng đồng USD, Vàng (XAUUSD), VN-Index và kỷ luật quản trị rủi ro giao dịch." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
@@ -24,7 +24,7 @@
       <button type="button" id="sidebar-close-btn" class="sidebar-close-btn" aria-label="Đóng thanh bên">&times;</button>
 
       <div class="sidebar-profile">
-        <a href="#/" class="avatar-ring" aria-label="Về trang chủ Trading">
+        <a href="#/page/ho-so-gioi-thieu" class="avatar-ring" aria-label="Xem hồ sơ Trading">
           <svg class="avatar-wave-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <defs>
               <radialGradient id="avatarBg" cx="50%" cy="50%" r="50%">
@@ -48,21 +48,18 @@
               </filter>
             </defs>
             <circle cx="60" cy="60" r="57" fill="url(#avatarBg)" stroke="#8B2635" stroke-width="2" />
-            <!-- Soft background waveform -->
             <path d="M4 62 Q18 38, 30 62 T54 58 T78 66 T102 52 T116 62" stroke="#800020" stroke-width="2.5" stroke-opacity="0.65" fill="none" />
             <path d="M4 66 Q16 82, 28 54 T52 72 T76 48 T98 68 T116 56" stroke="#BE123C" stroke-width="1.6" stroke-opacity="0.7" fill="none" />
-            <!-- Primary glowing waveform -->
             <path d="M6 60 L16 56 L23 70 L31 44 L40 66 L48 52 L57 74 L66 42 L74 63 L83 50 L92 71 L101 47 L114 60" stroke="url(#waveStrokeMain)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#waveGlow)" fill="none" />
-            <!-- Fine bright pulse line -->
             <path d="M8 60 Q22 50, 35 62 T62 56 T88 64 T112 58" stroke="#FFE4E6" stroke-width="1" stroke-opacity="0.7" fill="none" />
           </svg>
         </a>
 
-        <div class="sidebar-brand-name">TRADING</div>
+        <a href="#/page/ho-so-gioi-thieu" class="sidebar-brand-name">TRADING</a>
 
-        <button type="button" id="profile-modal-btn" class="btn-profile">
+        <a href="#/page/ho-so-gioi-thieu" id="profile-modal-btn" class="btn-profile">
           TRUY CẬP HỒ SƠ
-        </button>
+        </a>
       </div>
 
       <hr class="sidebar-divider" />
@@ -77,7 +74,7 @@
       <hr class="sidebar-divider" />
 
       <!-- Archive Accordion (Populated dynamically from posts/) -->
-      <details class="sidebar-accordion" id="sidebar-archive" open>
+      <details class="sidebar-accordion" id="sidebar-archive">
         <summary class="sidebar-accordion-summary">
           <span>Lưu trữ</span>
           <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -90,7 +87,7 @@
       </details>
 
       <!-- Labels Accordion (Populated dynamically from posts/) -->
-      <details class="sidebar-accordion" id="sidebar-labels" open>
+      <details class="sidebar-accordion" id="sidebar-labels">
         <summary class="sidebar-accordion-summary">
           <span>Nhãn</span>
           <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -125,11 +122,12 @@
 
           <nav class="top-nav-links" aria-label="Điều hướng nhanh">
             <a href="#/" class="top-nav-item active" data-nav="home">TRANG CHỦ</a>
-            <a href="#/label/GI%E1%BB%9AI%20THI%E1%BB%86U" class="top-nav-item" data-label="GIỚI THIỆU">GIỚI THIỆU</a>
-            <a href="#/label/C%E1%BB%98NG%20%C4%90%E1%BB%92NG" class="top-nav-item" data-label="CỘNG ĐỒNG">CỘNG ĐỒNG</a>
+            <a href="#/page/ho-so-gioi-thieu" class="top-nav-item" data-page="ho-so-gioi-thieu">GIỚI THIỆU</a>
+            <a href="#/label/PH%C3%82N%20T%C3%8DCH%20TH%E1%BB%8A%20TR%C6%AF%E1%BB%9CNG" class="top-nav-item" data-label="PHÂN TÍCH THỊ TRƯỜNG">PHÂN TÍCH THỊ TRƯỜNG</a>
+            <a href="#/page/cong-dong" class="top-nav-item" data-page="cong-dong">CỘNG ĐỒNG</a>
             <a href="#/label/CHIA%20S%E1%BA%BA%20L%E1%BB%86NH%20GIAO%20D%E1%BB%8ACH" class="top-nav-item" data-label="CHIA SẺ LỆNH GIAO DỊCH">CHIA SẺ LỆNH GIAO DỊCH</a>
-            <a href="#/label/S%C3%80N%20GIAO%20D%E1%BB%8ACH" class="top-nav-item" data-label="SÀN GIAO DỊCH">SÀN GIAO DỊCH</a>
-            <a href="#/label/LI%C3%8AN%20H%E1%BB%86" class="top-nav-item" data-label="LIÊN HỆ">LIÊN HỆ</a>
+            <a href="#/page/san-giao-dich" class="top-nav-item" data-page="san-giao-dich">SÀN GIAO DỊCH</a>
+            <a href="#/page/lien-he" class="top-nav-item" data-page="lien-he">LIÊN HỆ</a>
           </nav>
 
           <div class="top-nav-actions">
@@ -193,14 +191,12 @@
             <rect width="1200" height="280" fill="url(#bannerGlow1)" />
             <rect width="1200" height="280" fill="url(#bannerGlow2)" />
 
-            <!-- Subtle financial grid lines -->
             <g stroke="#722F37" stroke-opacity="0.12" stroke-width="1">
               <line x1="0" y1="70" x2="1200" y2="70" />
               <line x1="0" y1="140" x2="1200" y2="140" />
               <line x1="0" y1="210" x2="1200" y2="210" />
             </g>
 
-            <!-- Stylized Financial Candlesticks -->
             <g fill="#9F1239" fill-opacity="0.34" stroke="#BE123C" stroke-opacity="0.45" stroke-width="1.2">
               <line x1="210" y1="175" x2="210" y2="225" /><rect x="205" y="188" width="10" height="24" rx="1.5" />
               <line x1="238" y1="162" x2="238" y2="212" /><rect x="233" y="172" width="10" height="28" rx="1.5" />
@@ -222,12 +218,10 @@
               <line x1="1044" y1="24" x2="1044" y2="86" /><rect x="1039" y="36" width="10" height="32" rx="1.5" />
             </g>
 
-            <!-- Flowing Market Waves -->
             <path d="M-20 198 C160 148, 250 245, 430 185 C600 128, 720 145, 890 88 C1010 48, 1090 55, 1220 14" stroke="url(#waveLine1)" stroke-width="2.6" fill="none" />
             <path d="M-20 225 C190 175, 310 258, 495 198 C670 142, 795 182, 955 112 C1065 65, 1135 72, 1220 38" stroke="url(#waveLine2)" stroke-width="1.8" fill="none" />
             <path d="M-20 165 C220 225, 390 135, 610 170 C810 202, 960 90, 1220 52" stroke="#E11D48" stroke-opacity="0.22" stroke-width="1.2" fill="none" />
 
-            <!-- Subtle bokeh dots -->
             <circle cx="962" cy="146" r="18" fill="#BE123C" fill-opacity="0.16" />
             <circle cx="1065" cy="128" r="10" fill="#E11D48" fill-opacity="0.14" />
             <circle cx="290" cy="120" r="14" fill="#722F37" fill-opacity="0.18" />
@@ -238,205 +232,40 @@
         </div>
 
         <div class="hero-banner-content">
-          <h1 class="hero-banner-title">Trading</h1>
+          <div class="hero-title-group">
+            <h1 class="hero-banner-title">Trading</h1>
+            <p class="hero-banner-subtitle">Blog chia sẻ phân tích kinh tế vĩ mô, lịch kinh tế Mỹ – Việt Nam, xu hướng đồng USD, Vàng (XAUUSD), VN-Index và kỷ luật quản trị rủi ro giao dịch.</p>
+          </div>
+
           <nav class="banner-pill-nav" aria-label="Danh mục chính của blog">
             <a href="#/" class="banner-nav-link active" data-nav="home">TRANG CHỦ</a>
-            <a href="#/label/GI%E1%BB%9AI%20THI%E1%BB%86U" class="banner-nav-link" data-label="GIỚI THIỆU">GIỚI THIỆU</a>
-            <a href="#/label/C%E1%BB%98NG%20%C4%90%E1%BB%92NG" class="banner-nav-link" data-label="CỘNG ĐỒNG">CỘNG ĐỒNG</a>
+            <a href="#/page/ho-so-gioi-thieu" class="banner-nav-link" data-page="ho-so-gioi-thieu">GIỚI THIỆU</a>
+            <a href="#/label/PH%C3%82N%20T%C3%8DCH%20TH%E1%BB%8A%20TR%C6%AF%E1%BB%9CNG" class="banner-nav-link" data-label="PHÂN TÍCH THỊ TRƯỜNG">PHÂN TÍCH THỊ TRƯỜNG</a>
+            <a href="#/page/cong-dong" class="banner-nav-link" data-page="cong-dong">CỘNG ĐỒNG</a>
             <a href="#/label/CHIA%20S%E1%BA%BA%20L%E1%BB%86NH%20GIAO%20D%E1%BB%8ACH" class="banner-nav-link" data-label="CHIA SẺ LỆNH GIAO DỊCH">CHIA SẺ LỆNH GIAO DỊCH</a>
-            <a href="#/label/S%C3%80N%20GIAO%20D%E1%BB%8ACH" class="banner-nav-link" data-label="SÀN GIAO DỊCH">SÀN GIAO DỊCH</a>
-            <a href="#/label/LI%C3%8AN%20H%E1%BB%86" class="banner-nav-link" data-label="LIÊN HỆ">LIÊN HỆ</a>
+            <a href="#/page/san-giao-dich" class="banner-nav-link" data-page="san-giao-dich">SÀN GIAO DỊCH</a>
+            <a href="#/page/lien-he" class="banner-nav-link" data-page="lien-he">LIÊN HỆ</a>
           </nav>
         </div>
       </section>
 
       <!-- MAIN CONTENT AREA -->
       <main class="main-content">
-        <!-- HOME VIEW -->
+        <!-- HOME & LABEL FEED VIEW -->
         <section id="home-view" class="content-wrap home-view">
 
-          <!-- Blogger-style Active Label Banner (shown when viewing #/label/<Label>) -->
-          <div id="label-view-bar" class="label-view-bar" hidden>
-            <div class="label-view-info">
-              <span class="label-view-kicker">Hiển thị các bài đăng có nhãn</span>
-              <span id="label-view-name" class="label-view-pill"></span>
-              <span id="label-view-count" class="label-view-count"></span>
-            </div>
-            <a href="#/" id="label-view-clear" class="btn-outline-subtle">Hiển thị tất cả bài đăng</a>
+          <!-- Quick Topic Filter Strip (Matches Blogger's CHỦ ĐỀ NỔI BẬT bar) -->
+          <div id="tr-topic-strip" class="tr-topic-strip" role="navigation" aria-label="Lọc nhanh theo chủ đề nổi bật">
+            <span class="tr-topic-label">Chủ đề nổi bật:</span>
+            <button type="button" class="tr-topic-pill active" data-quick-topic="Tất cả">Tất cả bài viết</button>
+            <button type="button" class="tr-topic-pill" data-quick-topic="Vĩ mô Mỹ &amp; USD">Vĩ mô Mỹ &amp; USD</button>
+            <button type="button" class="tr-topic-pill" data-quick-topic="Kinh tế Việt Nam">Kinh tế Việt Nam</button>
+            <button type="button" class="tr-topic-pill" data-quick-topic="Vàng (XAUUSD)">Vàng (XAUUSD)</button>
+            <button type="button" class="tr-topic-pill" data-quick-topic="CHIA SẺ LỆNH GIAO DỊCH">Chia sẻ lệnh</button>
           </div>
 
-          <!-- FEATURED MACRO REPORT CARD (Matches Macro Briefing Visual Spec) -->
-          <article class="macro-feature-card" id="featured-macro-card">
-            <div class="macro-feature-top">
-              <div>
-                <h2 class="macro-feature-title">Toàn Cảnh Vĩ Mô &amp; Đồng USD Tuần Lễ Giáng Sinh (21/12 – 25/12/2026)</h2>
-                <div class="macro-feature-date">Tháng 12 24, 2026 &middot; Báo cáo tiêu điểm tuần</div>
-              </div>
-              <div class="macro-feature-actions">
-                <button type="button" id="toggle-macro-card" class="btn-outline-subtle" aria-expanded="true">Thu gọn</button>
-                <button type="button" class="icon-share-btn" data-share-title="Toàn Cảnh Vĩ Mô & Đồng USD Tuần Lễ Giáng Sinh (21/12 – 25/12/2026)" aria-label="Chia sẻ báo cáo">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="18" cy="5" r="3"></circle>
-                    <circle cx="6" cy="12" r="3"></circle>
-                    <circle cx="18" cy="19" r="3"></circle>
-                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                  </svg>
-                </button>
-              </div>
-            </div>
-
-            <!-- Inner Report Body -->
-            <div class="macro-report-sheet" id="macro-report-body">
-              <!-- Gradient Black - Burgundy Report Title Box -->
-              <header class="report-hero-box">
-                <div class="report-hero-kicker">BÁO CÁO QUAN SÁT THỊ TRƯỜNG THẾ GIỚI</div>
-                <div class="report-hero-sub">NHÀ KINH TẾ QUAN SÁT THỊ TRƯỜNG TOÀN CẦU</div>
-
-                <div class="report-meta-strip">
-                  <span class="report-meta-item">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                    21/12 – 25/12/2026
-                  </span>
-                  <span class="report-meta-item">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-                    Mức độ tác động: <strong class="impact-high-text">CAO (HIGH)</strong>
-                  </span>
-                  <span class="report-meta-item">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    Cập nhật: 24/12/2026
-                  </span>
-                </div>
-
-                <div class="report-kpi-row">
-                  <span class="kpi-pill"><span class="kpi-dot kpi-dot-green"></span><strong>DXY:</strong> 106.32</span>
-                  <span class="kpi-pill"><span class="kpi-dot kpi-dot-amber"></span><strong>Tỷ giá:</strong> ~26.047 VND/USD</span>
-                  <span class="kpi-pill"><span class="kpi-dot kpi-dot-wine"></span><strong>Lãi suất Fed:</strong> 4.00% – 4.25%</span>
-                </div>
-              </header>
-
-              <!-- Economic Calendar Table -->
-              <section class="report-section">
-                <h3 class="report-section-heading">LỊCH KINH TẾ USD TÁC ĐỘNG CAO – TUẦN GIAO DỊCH</h3>
-                <div class="econ-table-wrap">
-                  <table class="econ-table">
-                    <thead>
-                      <tr>
-                        <th class="col-time">Thời gian</th>
-                        <th class="col-event">Sự kiện</th>
-                        <th class="col-impact">Mức độ</th>
-                        <th class="col-forecast">Dự báo</th>
-                        <th class="col-previous">Kỳ trước</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr class="econ-day-row">
-                        <td colspan="5">Thứ Tư, 23/12/2026</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Thu nhập cá nhân MoM (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +0.3%</td>
-                        <td class="col-previous">Kỳ trước: +0.7%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Chỉ số giá PCE YoY (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +3.7%</td>
-                        <td class="col-previous">Kỳ trước: +3.9%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Chỉ số giá PCE cốt lõi MoM (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +0.2%</td>
-                        <td class="col-previous">Kỳ trước: +0.3%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Chỉ số giá PCE cốt lõi YoY (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +3.3%</td>
-                        <td class="col-previous">Kỳ trước: +3.3%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">GDP theo quý cuối cùng (Q3/2026)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +4.3%</td>
-                        <td class="col-previous">Kỳ trước: +2.2%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Đơn đặt hàng lâu bền MoM (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +0.1%</td>
-                        <td class="col-previous">Kỳ trước: +0.2%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Chi tiêu cá nhân MoM (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: +0.3%</td>
-                        <td class="col-previous">Kỳ trước: +0.3%</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">22:00</td>
-                        <td class="col-event">Bán nhà mới (Tháng 11)</td>
-                        <td class="col-impact"><span class="impact-bars" aria-label="Mức độ cao 5/5"><i></i><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: 660K</td>
-                        <td class="col-previous">Kỳ trước: 701K</td>
-                      </tr>
-                      <tr class="econ-day-row">
-                        <td colspan="5">Thứ Năm, 24/12/2026</td>
-                      </tr>
-                      <tr>
-                        <td class="col-time">20:30</td>
-                        <td class="col-event">Đơn xin trợ cấp thất nghiệp lần đầu</td>
-                        <td class="col-impact"><span class="impact-bars impact-4" aria-label="Mức độ khá cao 4/5"><i></i><i></i><i></i><i></i></span></td>
-                        <td class="col-forecast">Dự báo: 190K</td>
-                        <td class="col-previous">Kỳ trước: 181K</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-
-              <!-- Two-Column Impact & Opportunity/Risk Grid -->
-              <section class="report-section">
-                <h3 class="report-section-heading">ĐÁNH GIÁ ẢNH HƯỞNG &amp; CƠ HỘI / RỦI RO</h3>
-                <div class="analysis-split-grid">
-                  <div class="analysis-panel analysis-panel-impact">
-                    <h4 class="analysis-panel-title">
-                      <span class="panel-icon" aria-hidden="true">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="15.5" r="5.5"></circle><path d="m21 2-9.6 9.6"></path><path d="m15.5 7.5 3 3L22 7l-3-3"></path></svg>
-                      </span>
-                      Lý do &amp; Tác động
-                    </h4>
-                    <p>Định hướng chính sách lãi suất Fed (4.00% – 4.25%), kỳ vọng thắt chặt kiểm soát lạm phát sang đầu năm 2027 cùng rủi ro thanh khoản mỏng dịp lễ cuối năm tạo nên biên độ nhiễu lớn trên đồng USD, vàng (XAUUSD) và tỷ giá USD/VND.</p>
-                  </div>
-
-                  <div class="analysis-panel analysis-panel-risk">
-                    <h4 class="analysis-panel-title">
-                      <span class="panel-icon" aria-hidden="true">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-                      </span>
-                      Cơ hội &amp; Rủi ro
-                    </h4>
-                    <ul>
-                      <li><strong>Cơ hội:</strong> Giao dịch USD theo động lượng nếu PCE lõi cao hơn dự báo; khai thác phân hóa chính sách giữa Fed với BoJ/ECB.</li>
-                      <li><strong>Rủi ro:</strong> Trượt giá (slippage) do thanh khoản mỏng; áp lực chốt lời cuối năm (“Sell the news”) và biến động tỷ giá USD/VND.</li>
-                    </ul>
-                  </div>
-                </div>
-              </section>
-            </div>
-          </article>
-
-          <!-- Search & Filter Toolbar -->
-          <div class="toolbar" id="search-toolbar" role="region" aria-label="Tìm kiếm và lọc bài viết">
+          <!-- Compact Search Toolbar (toggled smoothly or inline) -->
+          <div class="toolbar toolbar-compact" id="search-toolbar" role="region" aria-label="Tìm kiếm và lọc bài viết" hidden>
             <div class="search-box">
               <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="11" cy="11" r="8"></circle>
@@ -487,6 +316,31 @@
           </div>
         </section>
 
+        <!-- DEDICATED STATIC PAGES VIEW (Hồ Sơ & Giới Thiệu, Cộng Đồng, Sàn Giao Dịch, Liên Hệ) -->
+        <section id="static-page-view" class="content-wrap static-page-view" hidden>
+          <div class="static-page-card">
+            <div class="static-page-card-head">
+              <div id="static-page-badge" class="static-page-title-badge"></div>
+              <button type="button" id="static-page-share-btn" class="icon-share-btn" aria-label="Chia sẻ trang">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </button>
+            </div>
+            <div id="static-page-body"></div>
+          </div>
+
+          <!-- Related posts from the matching posts/ subfolder (if any) -->
+          <div id="static-page-related" class="static-page-related" hidden>
+            <div id="static-page-related-title" class="profile-section-title"></div>
+            <div id="static-page-related-list" class="posts-list"></div>
+          </div>
+        </section>
+
         <!-- ARTICLE DETAIL VIEW -->
         <section id="article-view" class="content-wrap article-view" hidden>
           <div class="article-topbar">
@@ -523,6 +377,21 @@
               <!-- Rendered Markdown Body -->
               <div class="prose" id="article-body"></div>
 
+              <!-- End-of-Post Community & 1-Click Share CTA Box (Matches Blogger) -->
+              <div class="tr-post-cta" id="article-post-cta">
+                <div class="tr-post-cta-top">
+                  <div>
+                    <h4>Thảo luận &amp; Nhận bản tin vĩ mô mới nhất</h4>
+                    <p>Tham gia cộng đồng <strong>FOREX TRADING</strong> để trao đổi góc nhìn USD, Vàng, VN-Index — hoặc sao chép link chia sẻ bài viết.</p>
+                  </div>
+                  <div class="tr-post-cta-btns">
+                    <a href="#/page/cong-dong" class="profile-btn-primary">👥 Nhóm Zalo (Mã QR)</a>
+                    <a href="https://discord.gg/pJxuFV6k" target="_blank" rel="noopener noreferrer" class="profile-btn-secondary">🎮 Discord</a>
+                    <button type="button" id="tr-copy-post-link" class="profile-btn-secondary">🔗 Sao chép link</button>
+                  </div>
+                </div>
+              </div>
+
               <!-- Disclaimer -->
               <aside class="disclaimer-box">
                 <strong>Lưu ý miễn trừ trách nhiệm:</strong> Nội dung bài viết thể hiện góc nhìn nghiên cứu và phân tích cá nhân mang tính tham khảo, không phải khuyến nghị mua bán hay tư vấn đầu tư tài chính.
@@ -543,27 +412,34 @@
         </section>
       </main>
 
-      <!-- Footer -->
+      <!-- Professional Centered Footer (Matches Blogger) -->
       <footer class="site-footer">
-        <div class="content-wrap footer-inner">
-          <div class="footer-left">
-            <span class="footer-brand">TRADING</span>
-            <span class="footer-sep">&middot;</span>
-            <span>Kinh tế Vĩ mô &amp; Phân tích Thị trường Tài chính</span>
-          </div>
-          <div class="footer-right">
-            <span>Đồng bộ tự động từ thư mục <code>posts/</code> &amp; <code>manifest.json</code></span>
+        <div class="content-wrap tr-footer-wrap">
+          <div class="tr-footer-brand">TRADING &middot; Kinh tế Vĩ mô &amp; Thị trường Tài chính</div>
+          <nav class="tr-footer-links" aria-label="Liên kết chân trang">
+            <a href="#/">Trang chủ</a>
+            <a href="#/page/ho-so-gioi-thieu">Giới thiệu</a>
+            <a href="#/label/PH%C3%82N%20T%C3%8DCH%20TH%E1%BB%8A%20TR%C6%AF%E1%BB%9CNG">Phân tích thị trường</a>
+            <a href="#/page/cong-dong">Cộng đồng</a>
+            <a href="#/page/san-giao-dich">Sàn giao dịch</a>
+            <a href="#/page/lien-he">Liên hệ</a>
+          </nav>
+          <div class="tr-footer-note">
+            Nội dung mang tính nghiên cứu &amp; tham khảo cá nhân, không phải khuyến nghị đầu tư tài chính. &copy; 2026 Trading.
           </div>
         </div>
       </footer>
     </div>
   </div>
 
-  <!-- Info / Navigation Modal -->
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" id="tr-back-to-top" aria-label="Lên đầu trang">&#8593;</button>
+
+  <!-- Info / Report Abuse Modal -->
   <div id="info-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h2 id="info-modal-title">Về Trading</h2>
+        <h2 id="info-modal-title">Thông tin</h2>
         <button type="button" class="modal-close" id="info-modal-close" aria-label="Đóng">&times;</button>
       </div>
       <div class="modal-body" id="info-modal-body"></div>
